@@ -79,30 +79,30 @@ This guide provides general information about how to use AI tools effectively. I
 
 **JirexAI, Inc.** — **יִרְאֶה**
 
-La Primera Empresa basada en el Logos. | Construimos Tecnología según el Diseño Original.
-The First Logos-Based Company. | We Build Technology to the Original Design.
-A Primeira Empresa baseada no Logos. | Construímos Tecnologia segundo o Design Original.
-La Première Entreprise fondée sur le Logos. | Nous Construisons la Technologie selon le Design Originel.
-Das Erste Unternehmen basierend auf dem Logos. | Wir Bauen Technologie nach dem Ursprünglichen Design.
-La Prima Azienda basata sul Logos. | Costruiamo Tecnologia secondo il Design Originale.
-Первая Компания, основанная на Логосе. | Мы Создаём Технологии по Изначальному Замыслу.
-Logos'a Dayanan İlk Şirket. | Teknolojiyi Orijinal Tasarıma Göre İnşa Ediyoruz.
-Pierwsza Firma oparta na Logosie. | Budujemy Technologię według Pierwotnego Projektu.
-Het Eerste Bedrijf gebaseerd op de Logos. | Wij Bouwen Technologie volgens het Oorspronkelijke Ontwerp.
-Det Första Företaget baserat på Logos. | Vi Bygger Teknik enligt den Ursprungliga Designen.
-Prima Companie bazată pe Logos. | Construim Tehnologie conform Designului Original.
-První Společnost založená na Logosu. | Stavíme Technologii podle Původního Návrhu.
-Η Πρώτη Εταιρεία βασισμένη στον Λόγο. | Χτίζουμε Τεχνολογία σύμφωνα με τον Αρχικό Σχεδιασμό.
-Az Első Vállalat a Logoszra Alapozva. | Technológiát Építünk az Eredeti Terv Szerint.
-Перша Компанія, заснована на Логосі. | Ми Будуємо Технології за Первісним Задумом.
-第一家基于逻各斯的公司。 | 我们按照原始设计构建技术。
-第一家基於邏各斯的公司。 | 我們按照原始設計構建技術。
-ロゴスに基づく最初の企業。 | 私たちはオリジナルの設計に従い技術を構築します。
-로고스에 기반한 최초의 기업. | 우리는 원래의 설계에 따라 기술을 구축합니다.
-लोगोस पर आधारित पहली कंपनी। | हम मूल डिज़ाइन के अनुसार तकनीक बनाते हैं।
-الشركة الأولى القائمة على اللوغوس. | نبني التكنولوجيا وفقاً للتصميم الأصلي.
-החברה הראשונה המבוססת על הלוגוס. | אנו בונים טכנולוגיה לפי העיצוב המקורי.
-Perusahaan Pertama berbasis Logos. | Kami Membangun Teknologi sesuai Desain Asli.
-Công Ty Đầu Tiên dựa trên Logos. | Chúng Tôi Xây Dựng Công Nghệ theo Thiết Kế Nguyên Bản.
-บริษัทแรกที่ก่อตั้งบนพระวจนะ | เราสร้างเทคโนโลยีตามการออกแบบดั้งเดิม
-Ang Unang Kumpanya na nakabase sa Logos. | Gumagawa Kami ng Teknolohiya ayon sa Orihinal na Disenyo.
+La Primera Empresa basada en el Logos. | Construimos Tecnología según el Diseño Original.  
+The First Logos-Based Company. | We Build Technology to the Original Design.  
+A Primeira Empresa baseada no Logos. | Construímos Tecnologia segundo o Design Original.  
+La Première Entreprise fondée sur le Logos. | Nous Construisons la Technologie selon le Design Originel.  
+Das Erste Unternehmen basierend auf dem Logos. | Wir Bauen Technologie nach dem Ursprünglichen Design.  
+La Prima Azienda basata sul Logos. | Costruiamo Tecnologia secondo il Design Originale.  
+Первая Компания, основанная на Логосе. | Мы Создаём Технологии по Изначальному Замыслу.  
+Logos'a Dayanan İlk Şirket. | Teknolojiyi Orijinal Tasarıma Göre İnşa Ediyoruz.  
+Pierwsza Firma oparta na Logosie. | Budujemy Technologię według Pierwotnego Projektu.  
+Het Eerste Bedrijf gebaseerd op de Logos. | Wij Bouwen Technologie volgens het Oorspronkelijke Ontwerp.  
+Det Första Företaget baserat på Logos. | Vi Bygger Teknik enligt den Ursprungliga Designen.  
+Prima Companie bazată pe Logos. | Construim Tehnologie conform Designului Original.  
+První Společnost založená na Logosu. | Stavíme Technologii podle Původního Návrhu.  
+Η Πρώτη Εταιρεία βασισμένη στον Λόγο. | Χτίζουμε Τεχνολογία σύμφωνα με τον Αρχικό Σχεδιασμό.  
+Az Első Vállalat a Logoszra Alapozva. | Technológiát Építünk az Eredeti Terv Szerint.  
+Перша Компанія, заснована на Логосі. | Ми Будуємо Технології за Первісним Задумом.  
+第一家基于逻各斯的公司。 | 我们按照原始设计构建技术。  
+第一家基於邏各斯的公司。 | 我們按照原始設計構建技術。  
+ロゴスに基づく最初の企業。 | 私たちはオリジナルの設計に従い技術を構築します。  
+로고스에 기반한 최초의 기업. | 우리는 원래의 설계에 따라 기술을 구축합니다.  
+लोगोस पर आधारित पहली कंपनी। | हम मूल डिज़ाइन के अनुसार तकनीक बनाते हैं।  
+الشركة الأولى القائمة على اللوغوس. | نبني التكنولوجيا وفقاً للتصميم الأصلي.  
+החברה הראשונה המבוססת על הלוגוס. | אנו בונים טכנולוגיה לפי העיצוב המקורי.  
+Perusahaan Pertama berbasis Logos. | Kami Membangun Teknologi sesuai Desain Asli.  
+Công Ty Đầu Tiên dựa trên Logos. | Chúng Tôi Xây Dựng Công Nghệ theo Thiết Kế Nguyên Bản.  
+บริษัทแรกที่ก่อตั้งบนพระวจนะ | เราสร้างเทคโนโลยีตามการออกแบบดั้งเดิม  
+Ang Unang Kumpanya na nakabase sa Logos. | Gumagawa Kami ng Teknolohiya ayon sa Orihinal na Disenyo.  
